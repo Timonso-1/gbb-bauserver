@@ -12,7 +12,7 @@ repositories {
 dependencies {
     compileOnly("io.papermc.paper:paper-api:26.3.build.+")
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
-    implementation("dev.jorel:commandapi-kotlin-paper:11.2.0")
+    implementation("dev.jorel:commandapi-kotlin-paper:12.1.0")
     compileOnly("dev.jorel:commandapi-paper-core:11.2.0")
 }
 
