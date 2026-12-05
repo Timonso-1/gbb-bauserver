@@ -1,7 +1,7 @@
 plugins {
-    kotlin("jvm") version "2.4.20-Beta1"
-    id("com.gradleup.shadow") version "9.5.1"
-    id("xyz.jpenilla.run-paper") version "3.0.2"
+    kotlin("jvm") version "2.5.0"
+    id("com.gradleup.shadow") version "9.6.1"
+    id("xyz.jpenilla.run-paper") version "3.1.0"
 }
 
 repositories {
@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.2.build.+")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
     implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
     implementation("dev.jorel:commandapi-kotlin-paper:11.2.0")
     compileOnly("dev.jorel:commandapi-paper-core:11.2.0")
